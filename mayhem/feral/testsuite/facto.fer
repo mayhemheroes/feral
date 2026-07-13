@@ -1,0 +1,9 @@
+let io = import('std/io');
+let facto = fn(num) {
+    let fact = 1;
+    for i in range(num, 1, -1) {
+        fact *= i;
+    }
+    return fact;
+};
+io.println(facto(5));

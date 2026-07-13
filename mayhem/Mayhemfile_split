@@ -1,0 +1,10 @@
+project: feral
+target: split
+
+cmds:
+  - cmd: /mayhem/build/fuzz_split
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/split/testsuite

@@ -1,0 +1,10 @@
+project: feral
+target: feral
+
+cmds:
+  - cmd: /mayhem/build/fuzz_feral
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/feral/testsuite

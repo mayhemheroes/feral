@@ -1,0 +1,3 @@
+let Struct = struct(member = 5);
+let instance = Struct();
+instance.member = 10;
